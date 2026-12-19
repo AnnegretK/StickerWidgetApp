@@ -77,6 +77,10 @@ With **Sticker Widget**, you can pin stickers and your favorite photos from your
 
 
 
+- - - 
+
+
+
 Haftungsausschluss (Disclaimer)
 
 Diese Software wird ohne Mängelgewähr („as is“) und ohne jegliche ausdrückliche oder stillschweigende Garantie bereitgestellt.
@@ -86,7 +90,7 @@ Der Entwickler hostet, speichert, verbreitet oder stellt keinerlei Medien oder I
 Der Autor übernimmt keine Haftung oder Verantwortung für eine missbräuchliche Verwendung der Anwendung oder für rechtliche Konsequenzen, die aus dem Handeln der Nutzer entstehen.
 
 
-- - -
+- - - 
 
 
 Disclaimer
